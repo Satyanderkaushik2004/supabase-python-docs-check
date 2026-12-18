@@ -1,0 +1,46 @@
+supabase-py 2.34.3
+
+✓ Vector bucket created: embeddings
+[OK    ] creating-vector-buckets.mdx line 54  
+✓ Index created: documents-openai
+[OK    ] creating-vector-buckets.mdx line 111  
+[BROKEN] storing-vectors.mdx line 71  AttributeError: 'dict' object has no attribute 'model_dump'
+[BROKEN] storing-vectors.mdx line 203  AttributeError: 'dict' object has no attribute 'model_dump'
+[BROKEN] storing-vectors.mdx line 316  AttributeError: 'dict' object has no attribute 'model_dump'
+✓ Vectors deleted successfully
+[OK    ] storing-vectors.mdx line 382  
+Batch failed at offset 0: 'dict' object has no attribute 'model_dump'
+✓ All vectors stored successfully
+[BROKEN] storing-vectors.mdx line 509  put() never reached the server (error swallowed by the snippet)
+[BROKEN] storing-vectors.mdx line 580  AttributeError: 'dict' object has no attribute 'model_dump'
+1. Doc 1
+   Similarity score: 0.1200
+[OK    ] querying-vectors.mdx line 63  
+[BROKEN] querying-vectors.mdx line 218  TypeError: 'coroutine' object is not iterable
+querying-vectors.mdx:325:6: RuntimeWarning: coroutine 'semantic_search' was never awaited
+RuntimeWarning: Enable tracemalloc to get the object allocation traceback
+[OK    ] querying-vectors.mdx line 325  
+doc-1: Doc 1
+[OK    ] querying-vectors.mdx line 401  
+Page 1: 1 vectors
+  - doc-1: Doc 1
+[OK    ] querying-vectors.mdx line 471  
+[BROKEN] querying-vectors.mdx line 569  SyntaxError: invalid syntax (querying-vectors.mdx:569, line 21)
+[OK    ] querying-vectors.mdx line 689  
+[OK    ] querying-vectors.mdx line 781  
+[BROKEN] querying-vectors.mdx line 837  TypeError: cannot convert dictionary update sequence element #0 to a sequence
+✓ Index created: documents-openai
+[OK    ] working-with-indexes.mdx line 73  
+All indexes: indexes=[ListIndexesResponseItem(indexName='documents-openai')] nextToken=None
+[OK    ] working-with-indexes.mdx line 158  
+Index: documents-openai
+[OK    ] working-with-indexes.mdx line 232  
+Index: documents-openai
+Dimension: 1536
+Distance metric: cosine
+[OK    ] working-with-indexes.mdx line 272  
+✓ Index deleted successfully
+[OK    ] working-with-indexes.mdx line 314  
+[BROKEN] working-with-indexes.mdx line 383  TypeError: cannot convert dictionary update sequence element #0 to a sequence
+
+9 of 23 Python snippets fail.

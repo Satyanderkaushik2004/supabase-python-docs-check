@@ -1,0 +1,33 @@
+[BROKEN] broadcast.mdx:260  IndentationError: unexpected indent (broadcast.mdx:260, line 11) 
+[BROKEN] broadcast.mdx:768   coroutine 'fake_subscribe' was never awaited
+[BROKEN] broadcast.mdx:1446  NameError: name 'client' is not defined 
+[BROKEN] getting_started.mdx:351  AttributeError: 'AsyncRealtimeChannel' object has no attribute 'send_broadcast_message' coroutine 'fake_subscribe' was never awaited
+[BROKEN] getting_started.mdx:715   coroutine 'fake_unsub' was never awaited
+[BROKEN] postgres-changes-filters.mdx:173   coroutine 'fake_subscribe' was never awaited
+[BROKEN] postgres-changes-filters.mdx:335   coroutine 'fake_subscribe' was never awaited
+[BROKEN] postgres-changes-filters.mdx:497   coroutine 'fake_subscribe' was never awaited
+[BROKEN] postgres-changes-filters.mdx:659   coroutine 'fake_subscribe' was never awaited
+[BROKEN] postgres-changes-filters.mdx:821   coroutine 'fake_subscribe' was never awaited
+[BROKEN] postgres-changes-filters.mdx:983   coroutine 'fake_subscribe' was never awaited
+[BROKEN] postgres-changes-filters.mdx:1145   coroutine 'fake_subscribe' was never awaited
+[BROKEN] postgres-changes-filters.mdx:1308   coroutine 'fake_subscribe' was never awaited
+[BROKEN] postgres-changes-filters.mdx:1471   coroutine 'fake_subscribe' was never awaited
+[BROKEN] postgres-changes-filters.mdx:1634   coroutine 'fake_subscribe' was never awaited
+[BROKEN] postgres-changes-filters.mdx:1797   coroutine 'fake_subscribe' was never awaited
+[BROKEN] postgres-changes-filters.mdx:1959   coroutine 'fake_subscribe' was never awaited
+[BROKEN] postgres-changes-filters.mdx:2132   coroutine 'fake_subscribe' was never awaited
+[BROKEN] postgres-changes.mdx:360   coroutine 'fake_subscribe' was never awaited
+[BROKEN] postgres-changes.mdx:730   coroutine 'fake_subscribe' was never awaited
+[BROKEN] postgres-changes.mdx:741   coroutine 'fake_subscribe' was never awaited
+[BROKEN] postgres-changes.mdx:752   coroutine 'fake_subscribe' was never awaited
+[BROKEN] postgres-changes.mdx:763   coroutine 'fake_subscribe' was never awaited
+[BROKEN] postgres-changes.mdx:945   coroutine 'fake_subscribe' was never awaited
+[BROKEN] postgres-changes.mdx:1067   coroutine 'fake_subscribe' was never awaited
+[BROKEN] postgres-changes.mdx:1200   coroutine 'fake_subscribe' was never awaited
+[BROKEN] postgres-changes.mdx:1305   coroutine 'fake_subscribe' was never awaited
+[BROKEN] postgres-changes.mdx:1474   coroutine 'fake_set_auth' was never awaited; coroutine 'fake_subscribe' was never awaited
+[BROKEN] presence.mdx:246  IndentationError: unexpected indent (presence.mdx:246, line 5) 
+[BROKEN] presence.mdx:394   coroutine 'fake_subscribe' was never awaited
+[BROKEN] presence.mdx:505   coroutine 'AsyncRealtimeChannel.untrack' was never awaited
+
+31 of 32 Realtime Python examples are broken.

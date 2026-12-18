@@ -1,0 +1,2 @@
+docs version : channel joined -> False | ["coroutine 'recording_subscribe' was never awaited"]
+with await   : channel joined -> True

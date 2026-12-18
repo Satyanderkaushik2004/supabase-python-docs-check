@@ -1,0 +1,48 @@
+supabase-py 2.34.3
+
+✓ Vector bucket created: embeddings
+[OK    ] creating-vector-buckets.mdx line 54  
+✓ Index created: documents-openai
+[OK    ] creating-vector-buckets.mdx line 111  
+✓ Vectors stored successfully
+[OK    ] storing-vectors.mdx line 71  
+✓ Stored batch 1 (3 vectors)
+[OK    ] storing-vectors.mdx line 204  
+✓ Vector updated successfully
+[OK    ] storing-vectors.mdx line 320  
+✓ Vectors deleted successfully
+[OK    ] storing-vectors.mdx line 386  
+Progress: 1/1
+✓ All vectors stored successfully
+[OK    ] storing-vectors.mdx line 513  
+[OK    ] storing-vectors.mdx line 586  
+1. Doc 1
+   Similarity score: 0.1200
+[OK    ] querying-vectors.mdx line 63  
+Doc 1 (88.0% similar)
+[OK    ] querying-vectors.mdx line 218  
+[OK    ] querying-vectors.mdx line 325  
+doc-1: Doc 1
+[OK    ] querying-vectors.mdx line 401  
+Page 1: 1 vectors
+  - doc-1: Doc 1
+[OK    ] querying-vectors.mdx line 471  
+[OK    ] querying-vectors.mdx line 569  
+[OK    ] querying-vectors.mdx line 689  
+[OK    ] querying-vectors.mdx line 781  
+[OK    ] querying-vectors.mdx line 837  
+✓ Index created: documents-openai
+[OK    ] working-with-indexes.mdx line 73  
+All indexes: indexes=[ListIndexesResponseItem(indexName='documents-openai')] nextToken=None
+[OK    ] working-with-indexes.mdx line 158  
+Index: documents-openai
+[OK    ] working-with-indexes.mdx line 232  
+Index: documents-openai
+Dimension: 1536
+Distance metric: cosine
+[OK    ] working-with-indexes.mdx line 272  
+✓ Index deleted successfully
+[OK    ] working-with-indexes.mdx line 314  
+[OK    ] working-with-indexes.mdx line 383  
+
+0 of 23 Python snippets fail.
