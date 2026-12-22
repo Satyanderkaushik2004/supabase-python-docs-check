@@ -7,11 +7,13 @@ from pathlib import Path
 import supabase as sp
 from realtime import RealtimeSubscribeStates
 from realtime._async.channel import AsyncRealtimeChannel as C
+from realtime.types import ChannelStates
 
 KEY = "eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoic2VydmljZV9yb2xlIn0.fake"
 log = []
 async def fake_subscribe(self, callback=None, *a, **k):
     log.append(("subscribe", self.topic))
+    self.state = ChannelStates.JOINED
     if callback: callback(RealtimeSubscribeStates.SUBSCRIBED, None)
     return self
 async def fake_send(self, *a, **k): log.append(("send", self.topic))
@@ -23,6 +25,8 @@ C.subscribe = fake_subscribe; C.send_broadcast = fake_send; C.send_presence = fa
 
 async def run(code, name):
     client = await sp.acreate_client("http://127.0.0.1:9", KEY)
+    async def fake_sign_in(credentials): log.append(("sign_in", credentials["email"]))
+    client.auth.sign_in_with_password = fake_sign_in
     env = {"supabase": client, "asyncio": asyncio, "datetime": datetime,
            "RealtimeSubscribeStates": RealtimeSubscribeStates, "print": lambda *a, **k: None}
     if "datetime.now(" in code and "datetime.datetime" not in code:
